@@ -12,4 +12,4 @@ Uygulamalar, araçlar ve okul projeleri üretiyorum. Hepsi tek yerde: **[hamarat
 
 Okul projeleri (RICAMBIO, KADER, Fibi, Kuveyt Türk API Portal): [hamaratlabs.com/okul-projeleri](https://hamaratlabs.com/okul-projeleri)
 
-İletişim: yusuf.hamarat@ozu.edu.tr
+İletişim: premium.hamarat@gmail.com
